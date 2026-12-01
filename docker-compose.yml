@@ -1,0 +1,5 @@
+services:
+  db:
+    image: postgres:16
+    environment: {POSTGRES_USER: signal, POSTGRES_PASSWORD: signal, POSTGRES_DB: signal}
+    ports: ["5432:5432"]
