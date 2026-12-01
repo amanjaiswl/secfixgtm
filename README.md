@@ -44,6 +44,10 @@ uv run pytest -q                     # 19 tests, no network
 ```
 HubSpot service-key scopes: `crm.objects.companies.read`, `crm.objects.companies.write`, `crm.schemas.companies.read`, `crm.schemas.companies.write`.
 
+
+<img width="735" height="332" alt="image" src="https://github.com/user-attachments/assets/deac5fee-6a6f-40bf-81db-75bf4ec74954" />
+
+
 ## Limits / next
 - Trust centers rendered only by JavaScript (some Vanta/SafeBase pages) can't be read, so "no public certificate" means *none found*, not *none exists*.
 - The seed list is hand-picked and includes some companies larger than Secfix's SMB target. Next: headcount bands and a real company source.
